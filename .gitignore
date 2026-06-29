@@ -1,0 +1,93 @@
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+*.whl
+
+# ============================================================
+# Virtual Environment
+# ============================================================
+venv/
+.venv/
+env/
+.env/
+ENV/
+env.bak/
+venv.bak/
+
+# ============================================================
+# Model Weights (downloaded separately)
+# ============================================================
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+F5-TTS_Emilia-ZH-EN/model_*.safetensors
+F5-TTS_Emilia-ZH-EN/vocos-mel-24khz/pytorch_model.bin
+F5-TTS_Emilia-ZH-EN/vocos-mel-24khz/*.bin
+
+# ModelScope metadata
+F5-TTS_Emilia-ZH-EN/.msc
+F5-TTS_Emilia-ZH-EN/.mv
+F5-TTS_Emilia-ZH-EN/.___*
+F5-TTS_Emilia-ZH-EN/vocos-mel-24khz/gitattributes
+
+# Model cache (from download script)
+.model_cache/
+.model_clone_temp/
+
+# ============================================================
+# User Data (contains personal voice recordings)
+# ============================================================
+user_data/users/
+user_data/users.json
+
+# ============================================================
+# Generated Audio (build artifacts)
+# ============================================================
+generated_audio/*.wav
+
+# ============================================================
+# IDE & Editor
+# ============================================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ============================================================
+# Logs
+# ============================================================
+*.log
+debug.log
+
+# ============================================================
+# Environment / Secrets
+# ============================================================
+.env
+.env.local
+.env.*.local
+*.secret
+
+# ============================================================
+# Temporary files
+# ============================================================
+temp_audio/
+*.tmp
+*.temp
+
+# ============================================================
+# Wheels directory
+# ============================================================
+wheels/

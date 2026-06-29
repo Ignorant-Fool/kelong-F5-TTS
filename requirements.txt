@@ -1,0 +1,25 @@
+# F5-TTS 音色克隆项目依赖
+# Python 3.11+
+
+# 核心依赖
+f5-tts>=0.1.0
+torch>=2.0.0
+safetensors>=0.4.0
+
+# 音频处理
+librosa>=0.10.0
+soundfile>=0.12.0
+sounddevice>=0.4.0
+
+# 数值计算
+numpy>=1.24.0
+
+# GUI (tkinter 通常随 Python 安装，无需额外安装)
+
+# 注意事项：
+# 1. 如果使用 GPU，请确保安装了 CUDA 版本的 PyTorch
+#    CUDA 11.8: pip install torch --index-url https://download.pytorch.org/whl/cu118
+#    CUDA 12.1: pip install torch --index-url https://download.pytorch.org/whl/cu121
+# 2. 模型文件已本地化，无需从网络下载
+# 3. vocos 编码器已包含在本地模型目录中
+# 4. 程序启动时会自动加载模型，首次运行可能需要较长时间
